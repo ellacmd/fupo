@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUPO | Furniture For Now Or Forever</title>
+    <meta name="description" content="Discover timeless furniture pieces crafted for modern living. Premium quality, free delivery, and made-to-order designs.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236B7B59'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia, serif' font-size='20' font-weight='600' fill='white'%3EF%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">FUPO</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#" class="nav__link">Home</a></li>
+                    <li><a href="#collections" class="nav__link">Collections</a></li>
+                    <li><a href="#rooms" class="nav__link">Rooms</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#contact" class="nav__link">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn" aria-label="Account">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="hero__title-line">FURNITURE FOR</span>
+                    <span class="hero__title-line">NOW OR FOREVER</span>
+                </h1>
+                <div class="hero__image">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80" alt="Modern living room with elegant sofa" loading="eager">
+                </div>
+            </div>
+            <div class="hero__filters">
+                <div class="filter-group">
+                    <label class="filter-label">Made By</label>
+                    <select class="filter-select">
+                        <option>Wood</option>
+                        <option>Metal</option>
+                        <option>Fabric</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Select Type</label>
+                    <select class="filter-select">
+                        <option>Sofa</option>
+                        <option>Chair</option>
+                        <option>Table</option>
+                        <option>Lamp</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label class="filter-label">Price</label>
+                    <select class="filter-select">
+                        <option>$50 - $500</option>
+                        <option>$500 - $1000</option>
+                        <option>$1000+</option>
+                    </select>
+                </div>
+                <button class="btn btn--primary">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Collections</h2>
+                <a href="#" class="view-all">View All <span>→</span></a>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--bestseller">Best Price</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&q=80" alt="Papillon Wally Light" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">6 Colors</span>
+                        <h3 class="product-card__name">Papillon Wally Light</h3>
+                        <p class="product-card__price">$60.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--top">Top Rated</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=400&q=80" alt="Pine Pendant Lamp" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">4 Colors</span>
+                        <h3 class="product-card__name">Pine Pendant Lamp</h3>
+                        <p class="product-card__price">$54.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge">3 Colors</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=400&q=80" alt="Low Oak Stool" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">3 Colors</span>
+                        <h3 class="product-card__name">Low Oak Stool</h3>
+                        <p class="product-card__price">$80.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--bestseller">Best Price</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=400&q=80" alt="Orient Pendant Lamp" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">1 Color</span>
+                        <h3 class="product-card__name">Orient Pendant Lamp</h3>
+                        <p class="product-card__price">$62.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--top">Top Rated</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Grey Sofa" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">1 Color</span>
+                        <h3 class="product-card__name">Grey Sofa</h3>
+                        <p class="product-card__price">$76.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge">1 Color</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1549497538-303791f2e6d5?w=400&q=80" alt="Leather Chair" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">1 Color</span>
+                        <h3 class="product-card__name">Leather Chair</h3>
+                        <p class="product-card__price">$42.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--bestseller">Best Price</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=400&q=80" alt="Wooden Side Table" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">2 Colors</span>
+                        <h3 class="product-card__name">Wooden Side Table</h3>
+                        <p class="product-card__price">$38.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="product-card" data-animate>
+                    <div class="product-card__badges">
+                        <span class="badge badge--top">Top Rated</span>
+                    </div>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&q=80" alt="Modern Armchair" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <span class="product-card__colors">4 Colors</span>
+                        <h3 class="product-card__name">Modern Armchair</h3>
+                        <p class="product-card__price">$95.00</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Furniture Quality Section -->
+    <section id="about" class="quality">
+        <div class="container quality__inner">
+            <div class="quality__content" data-animate>
+                <h2 class="quality__title">Furniture Quality</h2>
+                <p class="quality__subtitle">(*) Bedside Table</p>
+                <div class="quality__text">
+                    <h3>Things You Need To Know</h3>
+                    <p>There are many variations of passages of Lorem Ipsum available.</p>
+                </div>
+            </div>
+            <div class="quality__media" data-animate>
+                <div class="quality__video-wrapper">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Furniture craftsmanship video">
+                    <button class="play-btn" aria-label="Play video">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop By Room Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Shop By Room</h2>
+            </div>
+            <div class="rooms-grid">
+                <a href="#" class="room-card room-card--large" data-animate>
+                    <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80" alt="Bedroom" loading="lazy">
+                    <div class="room-card__overlay">
+                        <span class="room-card__number">02</span>
+                        <h3 class="room-card__name">Bedroom</h3>
+                    </div>
+                </a>
+                <a href="#" class="room-card" data-animate>
+                    <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600&q=80" alt="Dining Room" loading="lazy">
+                    <div class="room-card__overlay">
+                        <span class="room-card__number">03</span>
+                        <h3 class="room-card__name">Dining Room</h3>
+                    </div>
+                </a>
+                <a href="#" class="room-card" data-animate>
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&q=80" alt="Office Room" loading="lazy">
+                    <div class="room-card__overlay">
+                        <span class="room-card__number">04</span>
+                        <h3 class="room-card__name">Office Room</h3>
+                    </div>
+                </a>
+                <a href="#" class="room-card" data-animate>
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Kitchen Room" loading="lazy">
+                    <div class="room-card__overlay">
+                        <span class="room-card__number">05</span>
+                        <h3 class="room-card__name">Kitchen Room</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature" data-animate>
+                    <div class="feature__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5"></path>
+                            <path d="M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature__title">Made to Order</h3>
+                    <p class="feature__text">All Pieces made to order for you</p>
+                </div>
+                <div class="feature" data-animate>
+                    <div class="feature__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="feature__title">Free Delivery</h3>
+                    <p class="feature__text">Free Delivery for order World-wide</p>
+                </div>
+                <div class="feature" data-animate>
+                    <div class="feature__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <polyline points="1 20 1 14 7 14"></polyline>
+                            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature__title">Free Exchange</h3>
+                    <p class="feature__text">Exchange within 30 days</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Quality Products -->
+    <section class="best-products">
+        <div class="container best-products__inner">
+            <div class="best-products__content" data-animate>
+                <h2 class="best-products__title">Shop Our Best<br>Quality Product</h2>
+                <div class="best-products__discount">
+                    <div class="discount-badge">
+                        <span class="discount-badge__value">20%</span>
+                        <span class="discount-badge__text">On every Single<br>Purchase Just For<br>New-users</span>
+                    </div>
+                </div>
+            </div>
+            <div class="best-products__grid" data-animate>
+                <article class="product-card product-card--small">
+                    <span class="product-card__tag">1 Color</span>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=300&q=80" alt="Food Trolley" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Food Trolley</h3>
+                        <p class="product-card__price">$54.00</p>
+                    </div>
+                </article>
+                <article class="product-card product-card--small">
+                    <span class="product-card__tag">4 Colors</span>
+                    <div class="product-card__image">
+                        <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=300&q=80" alt="Cork Shelving Unit" loading="lazy">
+                    </div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Cork Shelving Unit</h3>
+                        <p class="product-card__price">$60.00</p>
+                    </div>
+                </article>
+            </div>
+            <a href="#" class="view-all-btn">View All</a>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container testimonials__inner">
+            <div class="testimonials__media" data-animate>
+                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=600&q=80" alt="Happy customer home" loading="lazy">
+                <button class="play-btn" aria-label="Play testimonial">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div class="testimonials__content" data-animate>
+                <h2 class="testimonials__title">Word of Our<br>Happy Customers</h2>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="label">Quality and Style!</span>
+                    </div>
+                    <blockquote class="testimonial-card__quote">
+                        <p><strong>Exceptional Quality and Style!</strong><br>
+                        With these items, she has appeared in several with Steven Holden and Co, and her favorite for SP Brazil.</p>
+                    </blockquote>
+                    <div class="testimonial-card__author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Joeshan Mehment" class="author-avatar">
+                        <div class="author-info">
+                            <strong>Joeshan Mehment</strong>
+                            <span>Web Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="contact" class="newsletter">
+        <div class="container newsletter__inner">
+            <div class="newsletter__content" data-animate>
+                <h2 class="newsletter__title">LET'S TALK<br>WITH US</h2>
+            </div>
+            <div class="newsletter__form-wrapper" data-animate>
+                <div class="newsletter__info">
+                    <h3>Subscribe to Our Newsletter<br>for More Information</h3>
+                    <p>Get all update about our new product, promos and discounts by submitting your email here!</p>
+                </div>
+                <form class="newsletter__form">
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter Your Email" required>
+                        <button type="submit" class="btn btn--dark">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="logo">FUPO</a>
+                <div class="footer__social">
+                    <span class="divider">—</span>
+                    <a href="#" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__newsletter">
+                <div class="input-group input-group--small">
+                    <input type="email" placeholder="Enter Your E...">
+                    <button type="submit" class="btn btn--small">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>Copyright 2024, Furniture.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('[data-animate]').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('.nav');
+        
+        mobileMenuBtn?.addEventListener('click', () => {
+            mobileMenuBtn.classList.toggle('active');
+            nav.classList.toggle('active');
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
